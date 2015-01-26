@@ -109,4 +109,4 @@ compile 'com.auth0.android:core:1.0.+'
         });
     }
   ```
-> More details about the parameters you can use check [this wiki page](https://github.com/auth0/Auth0.Android/wiki/Sending-authentication-parameters).
+> More details about the parameters you can use check [this wiki page](https://github.com/auth0/Lock.Android/wiki/Sending-authentication-parameters).
