@@ -1,5 +1,5 @@
-**Lock** by default handles all social authentication with a Browser installed in your Android device, but for some social connections you can use the Social provider installed app.
-The only connections that have native integration in Lock for Android are Facebook and Google+, and they have their own Android Library file (aar). To include them just add them to your `build.gradle` file:
+**Lock** by default handles all social authentication with a Browser installed in your Android device, but for some social connections you can take advantage of our native integration.
+We implemented native integration with Facebook and Google+ and bundled each of them in a separate Android Library (*aar* file), to start using them just add these lines in your `build.gradle`:
 
 ```gradle
 compile 'com.auth0.android:lock-facebook:1.1.+'
