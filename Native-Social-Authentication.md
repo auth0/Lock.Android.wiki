@@ -8,7 +8,7 @@ compile 'com.auth0.android:lock-googleplus:1.1.+'
 
 ## Configuration
 
-> Before following these steps, please check our [README](https://github.com/auth0/Lock.Android/blob/master/README.md#usage)
+> Before following these steps, please check our [README](https://github.com/auth0/Lock.Android/blob/master/README.md#install)
 
 ###Facebook
 
