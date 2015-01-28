@@ -2,8 +2,8 @@
 The only connections that have native integration in Lock for Android are Facebook and Google+, and they have their own Android Library file (aar). To include them just add them to your `build.gradle` file:
 
 ```gradle
-compile 'com.auth0.android:lock-facebook:1.0.0'
-compile 'com.auth0.android:lock-googleplus:1.0.0'
+compile 'com.auth0.android:lock-facebook:1.1.+'
+compile 'com.auth0.android:lock-googleplus:1.1.+'
 ```
 
 ## Configuration
@@ -34,7 +34,7 @@ public void onCreate() {
     lock = new LockBuilder()
             .loadFromApplication(this)
             .build();
-    FacebookIdentityProvider facebook = new FacebookIdentityProvider(lock);
+    FacebookIdentityProvider facebook = new FacebookIdentityProvider();
     lock.setProvider(Strategies.Facebook.getName(), facebook);
 }
 ```
@@ -60,7 +60,7 @@ public void onCreate() {
     lock = new LockBuilder()
             .loadFromApplication(this)
             .build();
-    GooglePlusIdentityProvider googleplus = new GooglePlusIdentityProvider(lock, this);
+    GooglePlusIdentityProvider googleplus = new GooglePlusIdentityProvider(this);
     lock.setProvider(Strategies.GooglePlus.getName(), googleplus);
 }
 ```
