@@ -2,7 +2,7 @@ For this tutorial, you need to create a new account in [Auth0](https://www.auth0
 
 1.  Add the following dependency to your project:
     ```gradle
-compile 'com.auth0.android:core:1.0.+'
+compile 'com.auth0.android:core:1.1.+'
     ```
 
 2. Create a new instance of `APIClient` and store it in your `Application` object (or a singleton).
